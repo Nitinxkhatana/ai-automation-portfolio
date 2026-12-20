@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nitin Kumar — AI Automation for Customer Operations</title>
+<meta name="description" content="Approval-gated AI email automation for online pharmacies and D2C brands: order-status replies, urgent approval/dispatch flags, team alerts, de-escalation drafts.">
+<style>
+:root{--bg:#07111f;--panel:#0d1b2e;--panel2:#10233c;--text:#eef4ff;--muted:#a9bcd6;--cyan:#22d3ee;--green:#34d399;--red:#f87171;--amber:#fbbf24;--line:#1e3a5c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#123a5e,transparent),var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--cyan)} .wrap{max-width:1080px;margin:auto;padding:28px 20px 70px}
+nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 0;color:var(--muted)}nav b{color:var(--text)}
+.hero{padding:56px 0 34px}.eyebrow{color:var(--green);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.05;margin:14px 0}h2{font-size:30px;margin:0 0 14px}h3{margin:0 0 8px}
+.lead{font-size:20px;color:var(--muted);max-width:780px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;background:var(--cyan);color:#04202b;font-weight:800;text-decoration:none}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}
+.card p,.muted{color:var(--muted)}section{margin-top:52px}.tag{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:13px;margin:3px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.step{background:#0a2a3f;border:1px solid #155e75;padding:9px 13px;border-radius:999px;font-weight:650}.arrow{color:var(--cyan)}
+.rule{border-left:4px solid var(--red)} .rule.green{border-color:var(--green)} .rule.amber{border-color:var(--amber)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:14px;overflow:hidden}th,td{padding:13px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--cyan)}
+.price{font-size:32px;font-weight:850}.small{font-size:14px;color:var(--muted)}footer{margin-top:60px;color:var(--muted);border-top:1px solid var(--line);padding-top:22px}
+.notice{background:#102a1f;border:1px solid #166534;border-radius:14px;padding:16px}
+</style></head><body><div class="wrap">
+<nav><b>Nitin Kumar</b><span>AI Automation · Customer Operations · <a href="mailto:nitinxkhatana@gmail.com">nitinxkhatana@gmail.com</a></span></nav>
+
+<header class="hero">
+<div class="eyebrow">Approval-gated AI automation</div>
+<h1>Faster customer replies.<br>No order quietly stuck.</h1>
+<p class="lead">I build email automation for online pharmacies and D2C brands that checks live order status, flags stuck approvals and dispatches as <b>URGENT</b>, alerts the right team, and drafts the reply — your staff approve before anything is sent.</p>
+<div class="cta"><a class="btn" href="demo-pharma-email-automation.html">Try the pharmacy demo</a><a class="btn alt" href="demo-clothing-email-automation.html">Try the clothing demo</a><a class="btn alt" href="mailto:nitinxkhatana@gmail.com?subject=Pilot%20discussion%20—%20AI%20email%20automation">Book a pilot discussion</a></div>
+<p class="small">Built from ~7 months handling email, phone and live chat for a UK online pharmacy operation. Honest status: working demos with mock data; seeking a first measured pilot. No live-client results are claimed.</p>
+</header>
+
+<section><h2>The problem I saw every day</h2>
+<div class="grid">
+<div class="card"><h3>“Where is my order?”</h3><p>Most queries were order status, approvals and delivery timelines — each answer meant checking multiple systems manually.</p></div>
+<div class="card"><h3>Orders sat too long</h3><p>Approval and dispatch queues stalled until a customer chased, then staff chased pharmacists or the warehouse over chat.</p></div>
+<div class="card"><h3>Messy tracking</h3><p>Multiple hand-made sheets, no single view of what is stuck, who owns it, and what happens next.</p></div>
+</div></section>
+
+<section><h2>How it works</h2>
+<div class="flow"><span class="step">Customer email</span><span class="arrow">→</span><span class="step">Intent + order identified</span><span class="arrow">→</span><span class="step">Live status checked</span><span class="arrow">→</span><span class="step">Urgent rules applied</span><span class="arrow">→</span><span class="step">Team alerted</span><span class="arrow">→</span><span class="step">Reply drafted</span><span class="arrow">→</span><span class="step">Human approves</span><span class="arrow">→</span><span class="step">CRM + sheet updated</span></div>
+<div class="grid" style="margin-top:16px">
+<div class="card rule"><h3>Rule 1 — Approval</h3><p>If it is not approved within the agreed time limit, we mark it <b>URGENT</b> on the site for pharmacist/doctor approval.</p></div>
+<div class="card rule"><h3>Rule 2 — Dispatch</h3><p>If it is not dispatched, we mark it <b>URGENT</b> for the warehouse to send it on an urgent basis.</p></div>
+<div class="card rule amber"><h3>Rule 3 — Team chat</h3><p>And on Google Chat too, we mention it — order number, days pending, urgent-ship, delays and scheduling, to the right team.</p></div>
+<div class="card rule green"><h3>Complex emails</h3><p>Sensitive or angry messages get a polite, assuring de-escalation draft with clear next steps, flagged for human review.</p></div>
+</div></section>
+
+<section><h2>Interactive demos</h2><div class="grid">
+<div class="card"><span class="tag">Online pharmacy</span><h3>Pharmacy Email Automation</h3><p>Delivery, approval-pending, warehouse dispatch, complex/emotional, repeat order and refund cases. Click an email, run the automation, approve the draft.</p><a class="btn" href="demo-pharma-email-automation.html">Open demo</a></div>
+<div class="card"><span class="tag">Clothing / D2C</span><h3>Clothing Email Automation</h3><p>Where-is-my-order, size exchange, paid-but-not-dispatched, refund pending, angry customer, discount/address change.</p><a class="btn" href="demo-clothing-email-automation.html">Open demo</a></div>
+</div><p class="small">Demo data is mock data. In a pilot, the same flow connects to your mailbox and order systems with limited, secure access.</p></section>
+
+<section><h2>Before vs. with automation</h2>
+<table><tr><th>Task</th><th>Manual today</th><th>With automation</th></tr>
+<tr><td>Order-status reply</td><td>Check several systems, then type</td><td>Status checked, draft ready to approve</td></tr>
+<tr><td>Stuck approval</td><td>Found when customer chases</td><td>Marked URGENT on site + pharmacist alerted</td></tr>
+<tr><td>Stuck dispatch</td><td>Warehouse chased by hand</td><td>Marked URGENT + warehouse alerted</td></tr>
+<tr><td>Difficult customer</td><td>Written from scratch under pressure</td><td>Calm de-escalation draft, human-reviewed</td></tr>
+<tr><td>Tracking</td><td>Multiple messy sheets</td><td>One simple auto-updated sheet</td></tr></table></section>
+
+<section><h2>Pilot packages</h2><div class="grid">
+<div class="card"><h3>Pilot</h3><div class="price">Scoped quote</div><p>One mailbox, approval-gated drafts, urgent rules, team alerts, tracking sheet. Measured before expanding.</p></div>
+<div class="card"><h3>Growth</h3><div class="price">Scoped quote</div><p>More mailboxes/channels, returns &amp; refunds flows, deeper system integrations, reporting.</p></div>
+<div class="card"><h3>Care plan</h3><div class="price">Monthly</div><p>Cloud hosting, remote updates, monitoring, prompt/rule tuning and support — no reinstalling for updates.</p></div>
+</div><p class="small">Final pricing depends on mailbox volume, systems to connect, and support needs. Indicative market context is in the research notes; no outcome is guaranteed.</p></section>
+
+<section><h2>How a pilot is measured</h2><div class="notice">
+<p>We agree the scorecard before starting: first-response time, draft accuracy/acceptance rate, stuck orders flagged before customer chase, approval/dispatch ageing, and staff minutes saved. Expand only if the numbers prove it.</p></div>
+<div class="flow" style="margin-top:16px"><span class="step">1 · Audit</span><span class="arrow">→</span><span class="step">2 · Build pilot</span><span class="arrow">→</span><span class="step">3 · Measure</span><span class="arrow">→</span><span class="step">4 · Scale</span></div></section>
+
+<section><h2>Trust &amp; safety</h2><div class="grid">
+<div class="card"><h3>Human approval</h3><p>Nothing is sent unchecked in the pilot. Sensitive cases are flagged for review.</p></div>
+<div class="card"><h3>Limited access</h3><p>Least-privilege access, agreed in writing, fully under your control and revocable.</p></div>
+<div class="card"><h3>Grounded answers</h3><p>Drafts use live order data and your policies — not invented delivery promises.</p></div>
+</div></section>
+
+<section><h2>About</h2><p class="muted">Nitin Kumar — BA final-year, DAV College Chandigarh, graduating 2027. Customer operations experience across email, phone, live chat, CRM records, SLA standards and Tier-2 escalation for a UK online pharmacy operation (Sep 2025–May 2026). Excel, SQL and Power BI basics; AI-assisted workflows with human verification; Python training, Infowiz Chandigarh (May–Aug 2023).</p>
+<p><span class="tag">Email automation</span><span class="tag">Order operations</span><span class="tag">Escalation rules</span><span class="tag">Google Chat alerts</span><span class="tag">CRM</span><span class="tag">Excel / SQL / Power BI basics</span></p></section>
+
+<footer>Contact: <a href="mailto:nitinxkhatana@gmail.com">nitinxkhatana@gmail.com</a> · <a href="https://www.linkedin.com/in/nitin-gujjar-61523b24a/">LinkedIn</a> · <a href="https://github.com/Nitinxkhatana">GitHub</a><br>Demo/pilot stage — mock data, no live-client claims.</footer>
+</div></body></html>
