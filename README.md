@@ -11,8 +11,7 @@ Approval-gated email automation for online pharmacies and D2C brands: checks liv
 - **[Portfolio page](index.html)** — problem, flow, demos, packages, pilot scorecard
 - **[Pharmacy demo](demo-pharma-email-automation.html)** — delivery, approval-pending, dispatch, complex/emotional, repeat order, refund
 - **[Clothing / D2C demo](demo-clothing-email-automation.html)** — where-is-my-order, exchange, stuck dispatch, refund, angry customer
-- **[Research notes](research-notes.md)** — how proven automation sellers present offers (inspiration only)
-- **[LinkedIn post draft](linkedin-post.md)** · **[Pitch email drafts](pitch-emails-with-portfolio.md)**
+- **[LinkedIn post draft](linkedin-post.md)**
 
 ## How it works
 
